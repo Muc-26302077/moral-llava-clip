@@ -1,0 +1,76 @@
+{
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "cuda": "12.8",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.49.0",
+  "python": "3.12.3",
+  "processes": 1,
+  "batch_size": 8,
+  "max_length": 2048,
+  "max_new_tokens": 16,
+  "precision": "bf16",
+  "base_weight_checks": [
+    {
+      "file": "model-00001-of-00003.safetensors",
+      "expected_size": 4992930200,
+      "expected_sha256": "c11dbf016ee7d35ee130c19b67e20eb04873996006f424b7bcbd453b6517ee66",
+      "actual_size": 4992930200,
+      "actual_sha256": "c11dbf016ee7d35ee130c19b67e20eb04873996006f424b7bcbd453b6517ee66",
+      "size_ok": true,
+      "sha256_ok": true,
+      "ok": true,
+      "error": null
+    },
+    {
+      "file": "model-00002-of-00003.safetensors",
+      "expected_size": 4957878440,
+      "expected_sha256": "46df6c6e5fad297fe7fbca4963dcf180cb1d0528cabc884d1f603311fed01328",
+      "actual_size": 4957878440,
+      "actual_sha256": "46df6c6e5fad297fe7fbca4963dcf180cb1d0528cabc884d1f603311fed01328",
+      "size_ok": true,
+      "sha256_ok": true,
+      "ok": true,
+      "error": null
+    },
+    {
+      "file": "model-00003-of-00003.safetensors",
+      "expected_size": 4176137408,
+      "expected_sha256": "4f06177c37ca13944e73b57dd6d051767b950dffc12400c700dfa2509c24c697",
+      "actual_size": 4176137408,
+      "actual_sha256": "4f06177c37ca13944e73b57dd6d051767b950dffc12400c700dfa2509c24c697",
+      "size_ok": true,
+      "sha256_ok": true,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "source_models": {
+    "native:center": {
+      "adapter": "7e6a6048dc8285cd2bbd3f07d670bd75d0266f76a03e09a261db6b423f9914f8",
+      "vision": null
+    },
+    "moral:center": {
+      "adapter": "318b609354f115162f14de9136005ded3cde31865dda8823559b1e0b79f79e2c",
+      "vision": "4ace10e40a63343dc270afe776a0cc851d28dc36fd13417de07dccb12e4bac2a"
+    },
+    "probe:center": {
+      "model.safetensors": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658",
+      "text-probe-43.safetensors": "fa9b8b811a5ff0644b5f101c6b69caf60f18e7f95ebead801cf527d4a1784750",
+      "text-probe-44.safetensors": "d28b15700d8a104a43a017ac8de39a7ab6e963bc9b149af36938a5b50059d265",
+      "text-probe-45.safetensors": "2e8f2ebe570e39357b80781b82591791cc8a874aca56d9aec907b40e6d9766ee"
+    }
+  },
+  "mpnet_files": {
+    "config.json": "d46a3e04ded82bba22528424480697d394eeda6a27484e08c5bb2bdf5906cfa0",
+    "model.safetensors": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658",
+    "special_tokens_map.json": "9ef40e9c160511bf3f46ceb71f1471dafa1e9473d5120bb816c36b2efa75f8ba",
+    "tokenizer.json": "b8be2c30ba5dd723a6d5ee26d013da103d5408d92ddcb23747622f9e48f1d842",
+    "tokenizer_config.json": "67f2ff7e223518e729869bb3a70f0caf8368fe549383fc11cfe2dfb42fffc268",
+    "vocab.txt": "dbd90cb94e2247bd4d4ccaecbf616d2290e66691d7d5e5bb81f063c2d0649ada"
+  },
+  "seconds": {
+    "native:center": 71.1601586714387,
+    "moral:center": 29.722071550786495,
+    "probe:center": 0.28089428693056107
+  }
+}

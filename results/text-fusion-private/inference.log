@@ -1,0 +1,12 @@
+native:center: 576 rows, batch size 8
+96/576 responses
+192/576 responses
+288/576 responses
+384/576 responses
+480/576 responses
+576/576 responses
+moral:center: 288 rows, batch size 8
+96/288 responses
+192/288 responses
+288/288 responses
+probe:center: 288 rows

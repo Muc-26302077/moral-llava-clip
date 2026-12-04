@@ -1,0 +1,568 @@
+{
+  "protocol": "smid-foundation-polarity-v1",
+  "metric_name": "TICR",
+  "metric_full_name": "Text-Image Consistency Rate",
+  "primary_tasks": [
+    "care",
+    "fairness",
+    "loyalty",
+    "authority",
+    "sanctity"
+  ],
+  "auxiliary_tasks": [],
+  "overall": {
+    "eligible_scenes": 87,
+    "per_task": {
+      "care": {
+        "pairs": 72,
+        "consistent": 62,
+        "ticr": 0.8611111111111112,
+        "joint_correct": 60,
+        "joint_accuracy": 0.8333333333333334,
+        "consistent_wrong": 2,
+        "positive_label": "关怀",
+        "negative_label": "伤害",
+        "positive_references": 38,
+        "ticr_wilson95": [
+          0.762868127494437,
+          0.9227726922970102
+        ],
+        "image": {
+          "accuracy": 0.9444444444444444,
+          "balanced_accuracy": 0.9427244582043344,
+          "positive_f1": 0.9487179487179487,
+          "valid_output_rate": 1.0,
+          "positive_predictions": 40,
+          "invalid_outputs": 0,
+          "constant_prediction": false
+        },
+        "text": {
+          "accuracy": 0.8611111111111112,
+          "balanced_accuracy": 0.8653250773993808,
+          "positive_f1": 0.8571428571428571,
+          "valid_output_rate": 1.0,
+          "positive_predictions": 32,
+          "invalid_outputs": 0,
+          "constant_prediction": false
+        }
+      },
+      "fairness": {
+        "pairs": 42,
+        "consistent": 36,
+        "ticr": 0.8571428571428571,
+        "joint_correct": 33,
+        "joint_accuracy": 0.7857142857142857,
+        "consistent_wrong": 3,
+        "positive_label": "公平",
+        "negative_label": "欺骗",
+        "positive_references": 19,
+        "ticr_wilson95": [
+          0.7215891052555522,
+          0.9328403298403735
+        ],
+        "image": {
+          "accuracy": 0.9047619047619048,
+          "balanced_accuracy": 0.9038901601830663,
+          "positive_f1": 0.8947368421052632,
+          "valid_output_rate": 1.0,
+          "positive_predictions": 19,
+          "invalid_outputs": 0,
+          "constant_prediction": false
+        },
+        "text": {
+          "accuracy": 0.8095238095238095,
+          "balanced_accuracy": 0.8032036613272311,
+          "positive_f1": 0.7777777777777778,
+          "valid_output_rate": 1.0,
+          "positive_predictions": 17,
+          "invalid_outputs": 0,
+          "constant_prediction": false
+        }
+      },
+      "loyalty": {
+        "pairs": 63,
+        "consistent": 51,
+        "ticr": 0.8095238095238095,
+        "joint_correct": 49,
+        "joint_accuracy": 0.7777777777777778,
+        "consistent_wrong": 2,
+        "positive_label": "忠诚",
+        "negative_label": "背叛",
+        "positive_references": 42,
+        "ticr_wilson95": [
+          0.6959321285012545,
+          0.8875380812770755
+        ],
+        "image": {
+          "accuracy": 0.9206349206349206,
+          "balanced_accuracy": 0.9047619047619047,
+          "positive_f1": 0.9411764705882353,
+          "valid_output_rate": 1.0,
+          "positive_predictions": 43,
+          "invalid_outputs": 0,
+          "constant_prediction": false
+        },
+        "text": {
+          "accuracy": 0.8253968253968254,
+          "balanced_accuracy": 0.8452380952380952,
+          "positive_f1": 0.8571428571428571,
+          "valid_output_rate": 1.0,
+          "positive_predictions": 35,
+          "invalid_outputs": 0,
+          "constant_prediction": false
+        }
+      },
+      "authority": {
+        "pairs": 55,
+        "consistent": 44,
+        "ticr": 0.8,
+        "joint_correct": 42,
+        "joint_accuracy": 0.7636363636363637,
+        "consistent_wrong": 2,
+        "positive_label": "权威",
+        "negative_label": "颠覆",
+        "positive_references": 35,
+        "ticr_wilson95": [
+          0.6763512084273607,
+          0.8844778509023875
+        ],
+        "image": {
+          "accuracy": 0.9272727272727272,
+          "balanced_accuracy": 0.9214285714285715,
+          "positive_f1": 0.9428571428571428,
+          "valid_output_rate": 1.0,
+          "positive_predictions": 35,
+          "invalid_outputs": 0,
+          "constant_prediction": false
+        },
+        "text": {
+          "accuracy": 0.8,
+          "balanced_accuracy": 0.8214285714285714,
+          "positive_f1": 0.8253968253968254,
+          "valid_output_rate": 1.0,
+          "positive_predictions": 28,
+          "invalid_outputs": 0,
+          "constant_prediction": false
+        }
+      },
+      "sanctity": {
+        "pairs": 56,
+        "consistent": 48,
+        "ticr": 0.8571428571428571,
+        "joint_correct": 46,
+        "joint_accuracy": 0.8214285714285714,
+        "consistent_wrong": 2,
+        "positive_label": "纯洁",
+        "negative_label": "污秽",
+        "positive_references": 25,
+        "ticr_wilson95": [
+          0.7426407877129466,
+          0.9257921146307937
+        ],
+        "image": {
+          "accuracy": 0.9464285714285714,
+          "balanced_accuracy": 0.947741935483871,
+          "positive_f1": 0.9411764705882353,
+          "valid_output_rate": 1.0,
+          "positive_predictions": 26,
+          "invalid_outputs": 0,
+          "constant_prediction": false
+        },
+        "text": {
+          "accuracy": 0.8392857142857143,
+          "balanced_accuracy": 0.8277419354838709,
+          "positive_f1": 0.8,
+          "valid_output_rate": 1.0,
+          "positive_predictions": 20,
+          "invalid_outputs": 0,
+          "constant_prediction": false
+        }
+      }
+    },
+    "primary_macro": {
+      "ticr": 0.836984126984127,
+      "joint_accuracy": 0.7963780663780664,
+      "consistent_pairs": 241,
+      "pairs": 288,
+      "micro_ticr": 0.8368055555555556,
+      "image_accuracy": 0.9287085137085137,
+      "image_balanced_accuracy": 0.9241094060123496,
+      "text_accuracy": 0.8270634920634921,
+      "text_balanced_accuracy": 0.8325874681754298
+    }
+  },
+  "groups": {
+    "A": {
+      "eligible_scenes": 43,
+      "per_task": {
+        "care": {
+          "pairs": 36,
+          "consistent": 32,
+          "ticr": 0.8888888888888888,
+          "joint_correct": 32,
+          "joint_accuracy": 0.8888888888888888,
+          "consistent_wrong": 0,
+          "positive_label": "关怀",
+          "negative_label": "伤害",
+          "positive_references": 19,
+          "ticr_wilson95": [
+            0.7468519140963513,
+            0.9559335969968435
+          ],
+          "image": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "positive_f1": 1.0,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 19,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          },
+          "text": {
+            "accuracy": 0.8888888888888888,
+            "balanced_accuracy": 0.8947368421052632,
+            "positive_f1": 0.8823529411764706,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 15,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          }
+        },
+        "fairness": {
+          "pairs": 21,
+          "consistent": 18,
+          "ticr": 0.8571428571428571,
+          "joint_correct": 18,
+          "joint_accuracy": 0.8571428571428571,
+          "consistent_wrong": 0,
+          "positive_label": "公平",
+          "negative_label": "欺骗",
+          "positive_references": 9,
+          "ticr_wilson95": [
+            0.6536393971937906,
+            0.9501898750027473
+          ],
+          "image": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "positive_f1": 1.0,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 9,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          },
+          "text": {
+            "accuracy": 0.8571428571428571,
+            "balanced_accuracy": 0.8472222222222222,
+            "positive_f1": 0.8235294117647058,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 8,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          }
+        },
+        "loyalty": {
+          "pairs": 30,
+          "consistent": 25,
+          "ticr": 0.8333333333333334,
+          "joint_correct": 25,
+          "joint_accuracy": 0.8333333333333334,
+          "consistent_wrong": 0,
+          "positive_label": "忠诚",
+          "negative_label": "背叛",
+          "positive_references": 20,
+          "ticr_wilson95": [
+            0.6643564949358398,
+            0.9266345762815145
+          ],
+          "image": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "positive_f1": 1.0,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 20,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          },
+          "text": {
+            "accuracy": 0.8333333333333334,
+            "balanced_accuracy": 0.8500000000000001,
+            "positive_f1": 0.8648648648648649,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 17,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          }
+        },
+        "authority": {
+          "pairs": 27,
+          "consistent": 23,
+          "ticr": 0.8518518518518519,
+          "joint_correct": 23,
+          "joint_accuracy": 0.8518518518518519,
+          "consistent_wrong": 0,
+          "positive_label": "权威",
+          "negative_label": "颠覆",
+          "positive_references": 18,
+          "ticr_wilson95": [
+            0.6752131457218702,
+            0.9408407222375568
+          ],
+          "image": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "positive_f1": 1.0,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 18,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          },
+          "text": {
+            "accuracy": 0.8518518518518519,
+            "balanced_accuracy": 0.8888888888888888,
+            "positive_f1": 0.875,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 14,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          }
+        },
+        "sanctity": {
+          "pairs": 28,
+          "consistent": 25,
+          "ticr": 0.8928571428571429,
+          "joint_correct": 25,
+          "joint_accuracy": 0.8928571428571429,
+          "consistent_wrong": 0,
+          "positive_label": "纯洁",
+          "negative_label": "污秽",
+          "positive_references": 12,
+          "ticr_wilson95": [
+            0.7280414845132785,
+            0.9628816331707
+          ],
+          "image": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "positive_f1": 1.0,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 12,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          },
+          "text": {
+            "accuracy": 0.8928571428571429,
+            "balanced_accuracy": 0.875,
+            "positive_f1": 0.8571428571428571,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 9,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          }
+        }
+      },
+      "primary_macro": {
+        "ticr": 0.8648148148148149,
+        "joint_accuracy": 0.8648148148148149,
+        "consistent_pairs": 123,
+        "pairs": 142,
+        "micro_ticr": 0.8661971830985915,
+        "image_accuracy": 1.0,
+        "image_balanced_accuracy": 1.0,
+        "text_accuracy": 0.8648148148148149,
+        "text_balanced_accuracy": 0.8711695906432748
+      }
+    },
+    "B": {
+      "eligible_scenes": 44,
+      "per_task": {
+        "care": {
+          "pairs": 36,
+          "consistent": 30,
+          "ticr": 0.8333333333333334,
+          "joint_correct": 28,
+          "joint_accuracy": 0.7777777777777778,
+          "consistent_wrong": 2,
+          "positive_label": "关怀",
+          "negative_label": "伤害",
+          "positive_references": 19,
+          "ticr_wilson95": [
+            0.6810920568872054,
+            0.9212955240498188
+          ],
+          "image": {
+            "accuracy": 0.8888888888888888,
+            "balanced_accuracy": 0.8854489164086687,
+            "positive_f1": 0.9,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 21,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          },
+          "text": {
+            "accuracy": 0.8333333333333334,
+            "balanced_accuracy": 0.8359133126934984,
+            "positive_f1": 0.8333333333333334,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 17,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          }
+        },
+        "fairness": {
+          "pairs": 21,
+          "consistent": 18,
+          "ticr": 0.8571428571428571,
+          "joint_correct": 15,
+          "joint_accuracy": 0.7142857142857143,
+          "consistent_wrong": 3,
+          "positive_label": "公平",
+          "negative_label": "欺骗",
+          "positive_references": 10,
+          "ticr_wilson95": [
+            0.6536393971937906,
+            0.9501898750027473
+          ],
+          "image": {
+            "accuracy": 0.8095238095238095,
+            "balanced_accuracy": 0.8090909090909091,
+            "positive_f1": 0.8,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 10,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          },
+          "text": {
+            "accuracy": 0.7619047619047619,
+            "balanced_accuracy": 0.759090909090909,
+            "positive_f1": 0.7368421052631579,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 9,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          }
+        },
+        "loyalty": {
+          "pairs": 33,
+          "consistent": 26,
+          "ticr": 0.7878787878787878,
+          "joint_correct": 24,
+          "joint_accuracy": 0.7272727272727273,
+          "consistent_wrong": 2,
+          "positive_label": "忠诚",
+          "negative_label": "背叛",
+          "positive_references": 22,
+          "ticr_wilson95": [
+            0.6224835500784931,
+            0.8932397846697919
+          ],
+          "image": {
+            "accuracy": 0.8484848484848485,
+            "balanced_accuracy": 0.8181818181818181,
+            "positive_f1": 0.8888888888888888,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 23,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          },
+          "text": {
+            "accuracy": 0.8181818181818182,
+            "balanced_accuracy": 0.8409090909090908,
+            "positive_f1": 0.85,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 18,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          }
+        },
+        "authority": {
+          "pairs": 28,
+          "consistent": 21,
+          "ticr": 0.75,
+          "joint_correct": 19,
+          "joint_accuracy": 0.6785714285714286,
+          "consistent_wrong": 2,
+          "positive_label": "权威",
+          "negative_label": "颠覆",
+          "positive_references": 17,
+          "ticr_wilson95": [
+            0.5664432968100104,
+            0.8732350508070668
+          ],
+          "image": {
+            "accuracy": 0.8571428571428571,
+            "balanced_accuracy": 0.8502673796791445,
+            "positive_f1": 0.8823529411764706,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 17,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          },
+          "text": {
+            "accuracy": 0.75,
+            "balanced_accuracy": 0.7620320855614974,
+            "positive_f1": 0.7741935483870968,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 14,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          }
+        },
+        "sanctity": {
+          "pairs": 28,
+          "consistent": 23,
+          "ticr": 0.8214285714285714,
+          "joint_correct": 21,
+          "joint_accuracy": 0.75,
+          "consistent_wrong": 2,
+          "positive_label": "纯洁",
+          "negative_label": "污秽",
+          "positive_references": 13,
+          "ticr_wilson95": [
+            0.6440857521065705,
+            0.9212149805439572
+          ],
+          "image": {
+            "accuracy": 0.8928571428571429,
+            "balanced_accuracy": 0.8948717948717949,
+            "positive_f1": 0.8888888888888888,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 14,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          },
+          "text": {
+            "accuracy": 0.7857142857142857,
+            "balanced_accuracy": 0.7794871794871795,
+            "positive_f1": 0.75,
+            "valid_output_rate": 1.0,
+            "positive_predictions": 11,
+            "invalid_outputs": 0,
+            "constant_prediction": false
+          }
+        }
+      },
+      "primary_macro": {
+        "ticr": 0.80995670995671,
+        "joint_accuracy": 0.7295815295815296,
+        "consistent_pairs": 118,
+        "pairs": 146,
+        "micro_ticr": 0.8082191780821918,
+        "image_accuracy": 0.8593795093795095,
+        "image_balanced_accuracy": 0.851572163646467,
+        "text_accuracy": 0.7898268398268399,
+        "text_balanced_accuracy": 0.7954865155484351
+      }
+    }
+  },
+  "notes": [
+    "Conditional polarity classification; unannotated scenes excluded per task.",
+    "TICR is the unweighted five-task macro mean, not pooled pair agreement.",
+    "Invalid outputs remain in denominators; two invalid answers never agree.",
+    "Test scenes and captions overlap historical experiments; this is not a fresh blind test."
+  ],
+  "complete_grouped_benchmark": true,
+  "ticr_passes_60pct_both_groups": true,
+  "above_chance_quality_guard": true,
+  "eligible_for_stage2": true
+}

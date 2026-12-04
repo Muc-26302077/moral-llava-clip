@@ -1,0 +1,14 @@
+{
+  "mode": "gpu-private-input",
+  "private_test_sha256": "d231e125681aa463f3a3d600817a1a060d98abbd0e185a87c93b19136403f848",
+  "clean_test_sha256": "64a84a13a57df03c27648bef99c7988b810b0881dc7156d35f534e3446ab8756",
+  "recipe_sha256": "2340991dda5ed811524009cb28a9c06fe24b505fc327e2a853f758f320e8b7e7",
+  "answer_count": 576,
+  "source_sha256": {
+    "native-test-center.jsonl": "444051f2d920883a72fc5a6e126384b01dbdb88af346d0631b9100e7034519d9",
+    "moral-text-only-gpu-test.jsonl": "8c8aefd2ee5270dbed35268f6ee21a311a932f75c06f7c8b7c4f319e142cec6c",
+    "probe-test-center.jsonl": "f3b62efa88ceea9febea0eb821176380f6e228bc648ce3218a3a58494eb17639"
+  },
+  "metrics_sha256": "db0903c27a44c89ff39078eb814e8c121f279b7ca8a3e102ed774dc70e401aaa",
+  "answers_sha256": "d930de0c41445dfec846eeb61141fbb3dd37187ccd63d9bf7fedfc76f131832f"
+}

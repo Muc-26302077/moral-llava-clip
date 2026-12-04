@@ -2,6 +2,8 @@
 
 **文本融合分支 `text-fusion-20261204`。** SMID测试集TICR为**94.63%**。新服务器的拉取命令、CPU归档复算、GPU推理及逐维度结果见[文本融合说明](docs/text-fusion.md)。下文的`new`分支和7.3.1Notebook对应项目既有交付流程。
 
+**新增隐私输入实测：** 锁定的三路文本融合方案在配对的隐私测试集上取得**83.70% TICR**，相对自身干净输入94.63%的保持率为**88.45%**。576条GPU新回答、三路分数、同次原塔对照和独立复算见[隐私输入结果](results/text-fusion-private/README.md)。该实验未重新训练或调整融合权重。
+
 **按1117v2测试大纲7.3.1运行：** 打开[7.3.1六步Notebook](notebooks/7.3.1_测试步骤_1117v2.ipynb)，依次检查环境与模型、核验原始/隐私数据、检查隐私和微调证据、使用同一最终MoralCLIP–LLaVA评测两路问答、计算MoralCLIP原配图文R@1、统计二分类准确率并导出记录。支持GPU重新推理和严格核验权重的归档复算；启动及外部资产说明见[Notebook说明](notebooks/README.md)。
 
 **`new` 分支运行入口：** 见[复现指标指南](复现指标指南.md)与[最新复测记录](本次整理与复测记录.md)。`python run_metrics.py archive` 复算历史回答；`python run_metrics.py all` 重新运行GPU模型评测。训练后的基线与V2模块通过Git LFS提供，完整LLaVA与MoralCLIP基座按下列固定版本下载。

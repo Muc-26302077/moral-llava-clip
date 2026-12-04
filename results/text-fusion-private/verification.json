@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "reference": "Public clean-test labels and IDs; no private media required",
+  "answer_count": 576,
+  "private_ticr": 0.836984126984127,
+  "clean_ticr": 0.9462987012987012,
+  "ticr_retention_percent": 88.44819567388704,
+  "private_native_ticr": 0.8373809523809523,
+  "changed_text_answers": 4,
+  "improved_answers": 2,
+  "worsened_answers": 2,
+  "answers_sha256": "d930de0c41445dfec846eeb61141fbb3dd37187ccd63d9bf7fedfc76f131832f",
+  "metrics_sha256": "db0903c27a44c89ff39078eb814e8c121f279b7ca8a3e102ed774dc70e401aaa"
+}

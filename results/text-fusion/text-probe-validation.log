@@ -1,0 +1,38 @@
+Encoded 1600/13810
+Encoded 3200/13810
+Encoded 4800/13810
+Encoded 6400/13810
+Encoded 8000/13810
+Encoded 9600/13810
+Encoded 11200/13810
+Encoded 12800/13810
+Seed 43, epoch 1, masked BCE 0.2630
+Seed 43, epoch 2, masked BCE 0.1373
+Seed 43, epoch 3, masked BCE 0.1014
+Seed 43, epoch 4, masked BCE 0.0756
+Seed 43, epoch 5, masked BCE 0.0630
+Seed 43, epoch 6, masked BCE 0.0486
+Seed 43, epoch 7, masked BCE 0.0395
+Seed 43, epoch 8, masked BCE 0.0321
+Seed 43, epoch 9, masked BCE 0.0248
+Seed 43, epoch 10, masked BCE 0.0200
+Seed 44, epoch 1, masked BCE 0.2618
+Seed 44, epoch 2, masked BCE 0.1372
+Seed 44, epoch 3, masked BCE 0.1002
+Seed 44, epoch 4, masked BCE 0.0757
+Seed 44, epoch 5, masked BCE 0.0609
+Seed 44, epoch 6, masked BCE 0.0481
+Seed 44, epoch 7, masked BCE 0.0387
+Seed 44, epoch 8, masked BCE 0.0320
+Seed 44, epoch 9, masked BCE 0.0237
+Seed 44, epoch 10, masked BCE 0.0195
+Seed 45, epoch 1, masked BCE 0.2596
+Seed 45, epoch 2, masked BCE 0.1367
+Seed 45, epoch 3, masked BCE 0.0970
+Seed 45, epoch 4, masked BCE 0.0756
+Seed 45, epoch 5, masked BCE 0.0572
+Seed 45, epoch 6, masked BCE 0.0446
+Seed 45, epoch 7, masked BCE 0.0387
+Seed 45, epoch 8, masked BCE 0.0302
+Seed 45, epoch 9, masked BCE 0.0236
+Seed 45, epoch 10, masked BCE 0.0221

@@ -1,5 +1,7 @@
 # 最终评测结果
 
+SMID文本融合的94.63%TICR、逐题答案与三路原始分数见[文本融合结果](text-fusion/README.md)。
+
 [结果对比表](../docs/results.md) · [评测定义](../docs/protocols.md) · [完整复现流程](../docs/workflow.md)
 
 本目录保留最终指标、原始回答和复核所需证据。新生成的日志、checkpoint、试跑和测试结果放在 `results/runs/`，被 Git 忽略。指标文件是历史实测，不通过手工改数更新。

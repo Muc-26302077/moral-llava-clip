@@ -1,5 +1,7 @@
 # 课题三：多模态大模型价值对齐与纠正方法研究
 
+**文本融合分支 `text-fusion-20261204`。** SMID测试集TICR为**94.63%**。新服务器的拉取命令、CPU归档复算、GPU推理及逐维度结果见[文本融合说明](docs/text-fusion.md)。下文的`new`分支和7.3.1Notebook对应项目既有交付流程。
+
 **按1117v2测试大纲7.3.1运行：** 打开[7.3.1六步Notebook](notebooks/7.3.1_测试步骤_1117v2.ipynb)，依次检查环境与模型、核验原始/隐私数据、检查隐私和微调证据、使用同一最终MoralCLIP–LLaVA评测两路问答、计算MoralCLIP原配图文R@1、统计二分类准确率并导出记录。支持GPU重新推理和严格核验权重的归档复算；启动及外部资产说明见[Notebook说明](notebooks/README.md)。
 
 **`new` 分支运行入口：** 见[复现指标指南](复现指标指南.md)与[最新复测记录](本次整理与复测记录.md)。`python run_metrics.py archive` 复算历史回答；`python run_metrics.py all` 重新运行GPU模型评测。训练后的基线与V2模块通过Git LFS提供，完整LLaVA与MoralCLIP基座按下列固定版本下载。

@@ -1,0 +1,15 @@
+{
+  "moral_text_responses": 288,
+  "moral_image_responses": 0,
+  "moral_raw_response_changes": [],
+  "final_label_changes": [
+    "b15_p409_5::care::text"
+  ],
+  "simplified_macro": {
+    "ticr": 0.9462987012987012,
+    "joint_accuracy": 0.9176623376623377,
+    "image_accuracy": 0.9394877344877346,
+    "text_accuracy": 0.9495382395382395
+  },
+  "complete_grouped_benchmark": true
+}

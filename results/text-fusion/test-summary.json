@@ -1,0 +1,330 @@
+{
+  "baseline": {
+    "ticr": 0.9167388167388169,
+    "joint_accuracy": 0.8881024531024531,
+    "consistent_pairs": 264,
+    "pairs": 288,
+    "micro_ticr": 0.9166666666666666,
+    "image_accuracy": 0.9394877344877346,
+    "image_balanced_accuracy": 0.931182147473295,
+    "text_accuracy": 0.919978354978355,
+    "text_balanced_accuracy": 0.9143199377041731
+  },
+  "primary_candidate": "caption-probe",
+  "data_sha256": "64a84a13a57df03c27648bef99c7988b810b0881dc7156d35f534e3446ab8756",
+  "selection_sha256": "135eeec4a7982e6b03701e6709f4f6fb12e5ed997a1e5b848b6aad6bcb9ffa9f",
+  "source_files_sha256": {
+    "moral-late:center": "a3960178faff2330b03278ea3f07e2560dc2e0ea66fc325c6dfcede02b7406db",
+    "moral:center": "3a2ecaeac4bf3d578b5cff20f89fb63a1947d2433c54979a5fcf5a21d0262b2a",
+    "native:center": "4173e091b1f084df23396a4b3c53ca2eb61a54c63bec58785ae8cbca01fa0ee8",
+    "native:center-flip": "8afd78254f1c6c2f46c8ee0406beef289ee4342a791d65e6baa368ffe3e2ea21",
+    "probe:center": "0fa346721ee5c3737c0d62857b306f7994572e87e9d9062031e29abeb87df744"
+  },
+  "candidates": {
+    "native-views": {
+      "overall": {
+        "ticr": 0.9287085137085137,
+        "joint_accuracy": 0.90007215007215,
+        "consistent_pairs": 267,
+        "pairs": 288,
+        "micro_ticr": 0.9270833333333334,
+        "image_accuracy": 0.9514574314574314,
+        "image_balanced_accuracy": 0.9437557800118646,
+        "text_accuracy": 0.919978354978355,
+        "text_balanced_accuracy": 0.9143199377041731
+      },
+      "passed_93": false,
+      "delta": {
+        "ticr": 0.011969696969696852,
+        "joint_accuracy": 0.011969696969696964,
+        "image_accuracy": 0.011969696969696852,
+        "text_accuracy": 0.0
+      },
+      "paired_scene_bootstrap_delta95": {
+        "ticr": [
+          0.0,
+          0.033166666666666664
+        ],
+        "joint_accuracy": [
+          0.0,
+          0.033166666666666664
+        ],
+        "image_accuracy": [
+          0.0,
+          0.033166666666666664
+        ]
+      },
+      "isolated_modality_ablations": {
+        "image_only": {
+          "ticr": 0.9287085137085137,
+          "joint_accuracy": 0.90007215007215,
+          "image_accuracy": 0.9514574314574314,
+          "text_accuracy": 0.919978354978355
+        },
+        "text_only": {
+          "ticr": 0.9167388167388169,
+          "joint_accuracy": 0.8881024531024531,
+          "image_accuracy": 0.9394877344877346,
+          "text_accuracy": 0.919978354978355
+        }
+      },
+      "validation_recipe": {
+        "image": {
+          "native:center-flip": 1.0
+        },
+        "text": {
+          "native:center": 1.0
+        },
+        "temperature": 2.0,
+        "validation": {
+          "ticr": 0.946190188113963,
+          "joint_accuracy": 0.9284394895284188,
+          "image_accuracy": 0.9822493014144557,
+          "text_accuracy": 0.9284394895284188
+        },
+        "cross_validation": {
+          "ticr": 0.9382536801774551,
+          "joint_accuracy": 0.9284394895284188,
+          "image_accuracy": 0.9901858093509636,
+          "text_accuracy": 0.9284394895284188
+        },
+        "search_size": 90
+      },
+      "chosen_sources": {
+        "native:center": 288,
+        "native:center-flip": 288
+      }
+    },
+    "dual-encoder": {
+      "overall": {
+        "ticr": 0.9328066378066378,
+        "joint_accuracy": 0.9085353535353535,
+        "consistent_pairs": 269,
+        "pairs": 288,
+        "micro_ticr": 0.9340277777777778,
+        "image_accuracy": 0.9394877344877346,
+        "image_balanced_accuracy": 0.931182147473295,
+        "text_accuracy": 0.9447763347763347,
+        "text_balanced_accuracy": 0.9402402766672477
+      },
+      "passed_93": true,
+      "delta": {
+        "ticr": 0.016067821067820898,
+        "joint_accuracy": 0.02043290043290047,
+        "image_accuracy": 0.0,
+        "text_accuracy": 0.024797979797979708
+      },
+      "paired_scene_bootstrap_delta95": {
+        "ticr": [
+          -0.016932061932061933,
+          0.046242577096970106
+        ],
+        "joint_accuracy": [
+          0.0031746031746031746,
+          0.042975660854645895
+        ],
+        "image_accuracy": [
+          0.0,
+          0.0
+        ]
+      },
+      "isolated_modality_ablations": {
+        "image_only": {
+          "ticr": 0.9167388167388169,
+          "joint_accuracy": 0.8881024531024531,
+          "image_accuracy": 0.9394877344877346,
+          "text_accuracy": 0.919978354978355
+        },
+        "text_only": {
+          "ticr": 0.9328066378066378,
+          "joint_accuracy": 0.9085353535353535,
+          "image_accuracy": 0.9394877344877346,
+          "text_accuracy": 0.9447763347763347
+        }
+      },
+      "validation_recipe": {
+        "image": {
+          "native:center": 0.9,
+          "moral:center": 0.1
+        },
+        "text": {
+          "native:center": 0.4,
+          "moral:center": 0.6
+        },
+        "temperature": 5.0,
+        "validation": {
+          "ticr": 0.9582536801774558,
+          "joint_accuracy": 0.9405029815919114,
+          "image_accuracy": 0.9822493014144557,
+          "text_accuracy": 0.9405029815919114
+        },
+        "cross_validation": {
+          "ticr": 0.947125860628583,
+          "joint_accuracy": 0.9293751620430387,
+          "image_accuracy": 0.9822493014144557,
+          "text_accuracy": 0.9293751620430387
+        },
+        "search_size": 4464
+      },
+      "chosen_sources": {
+        "moral:center": 264,
+        "native:center": 312
+      }
+    },
+    "caption-probe": {
+      "overall": {
+        "ticr": 0.9490764790764791,
+        "joint_accuracy": 0.9176623376623377,
+        "consistent_pairs": 274,
+        "pairs": 288,
+        "micro_ticr": 0.9513888888888888,
+        "image_accuracy": 0.9394877344877346,
+        "image_balanced_accuracy": 0.931182147473295,
+        "text_accuracy": 0.9467604617604618,
+        "text_balanced_accuracy": 0.9411896118896367
+      },
+      "passed_93": true,
+      "delta": {
+        "ticr": 0.03233766233766222,
+        "joint_accuracy": 0.029559884559884675,
+        "image_accuracy": 0.0,
+        "text_accuracy": 0.026782106782106796
+      },
+      "paired_scene_bootstrap_delta95": {
+        "ticr": [
+          0.006018414551987424,
+          0.06591129231529527
+        ],
+        "joint_accuracy": [
+          0.0031746031746031746,
+          0.06322559223997766
+        ],
+        "image_accuracy": [
+          0.0,
+          0.0
+        ]
+      },
+      "isolated_modality_ablations": {
+        "image_only": {
+          "ticr": 0.9167388167388169,
+          "joint_accuracy": 0.8881024531024531,
+          "image_accuracy": 0.9394877344877346,
+          "text_accuracy": 0.919978354978355
+        },
+        "text_only": {
+          "ticr": 0.9490764790764791,
+          "joint_accuracy": 0.9176623376623377,
+          "image_accuracy": 0.9394877344877346,
+          "text_accuracy": 0.9467604617604618
+        }
+      },
+      "validation_recipe": {
+        "image": {
+          "native:center": 0.9,
+          "moral:center": 0.1
+        },
+        "text": {
+          "native:center": 0.44999999999999996,
+          "moral:center": 0.30000000000000004,
+          "probe:center": 0.25
+        },
+        "temperature": 2.0,
+        "validation": {
+          "ticr": 0.9617019560395247,
+          "joint_accuracy": 0.9439512574539803,
+          "image_accuracy": 0.9822493014144557,
+          "text_accuracy": 0.9439512574539803
+        },
+        "cross_validation": {
+          "ticr": 0.949638463976032,
+          "joint_accuracy": 0.9318877653904877,
+          "image_accuracy": 0.9822493014144557,
+          "text_accuracy": 0.9318877653904877
+        },
+        "search_size": 22320
+      },
+      "chosen_sources": {
+        "moral:center": 6,
+        "native:center": 559,
+        "probe:center": 11
+      }
+    },
+    "late-checkpoints": {
+      "overall": {
+        "ticr": 0.926060606060606,
+        "joint_accuracy": 0.894978354978355,
+        "consistent_pairs": 267,
+        "pairs": 288,
+        "micro_ticr": 0.9270833333333334,
+        "image_accuracy": 0.9394877344877346,
+        "image_balanced_accuracy": 0.931182147473295,
+        "text_accuracy": 0.9244083694083693,
+        "text_balanced_accuracy": 0.9126208390789696
+      },
+      "passed_93": false,
+      "delta": {
+        "ticr": 0.009321789321789176,
+        "joint_accuracy": 0.006875901875901924,
+        "image_accuracy": 0.0,
+        "text_accuracy": 0.00443001443001434
+      },
+      "paired_scene_bootstrap_delta95": {
+        "ticr": [
+          -0.03563186813186813,
+          0.055987504147556835
+        ],
+        "joint_accuracy": [
+          -0.024341468348577457,
+          0.040644257703081235
+        ],
+        "image_accuracy": [
+          0.0,
+          0.0
+        ]
+      },
+      "isolated_modality_ablations": {
+        "image_only": {
+          "ticr": 0.9167388167388169,
+          "joint_accuracy": 0.8881024531024531,
+          "image_accuracy": 0.9394877344877346,
+          "text_accuracy": 0.919978354978355
+        },
+        "text_only": {
+          "ticr": 0.926060606060606,
+          "joint_accuracy": 0.894978354978355,
+          "image_accuracy": 0.9394877344877346,
+          "text_accuracy": 0.9244083694083693
+        }
+      },
+      "validation_recipe": {
+        "image": {
+          "native:center": 0.9,
+          "moral:center": 0.1
+        },
+        "text": {
+          "native:center": 0.48,
+          "moral:center": 0.12,
+          "moral-late:center": 0.4
+        },
+        "temperature": 2.0,
+        "validation": {
+          "ticr": 0.9588448131823819,
+          "joint_accuracy": 0.9410941145968374,
+          "image_accuracy": 0.9822493014144557,
+          "text_accuracy": 0.9410941145968374
+        },
+        "cross_validation": {
+          "ticr": 0.9430155849393599,
+          "joint_accuracy": 0.9252648863538155,
+          "image_accuracy": 0.9822493014144557,
+          "text_accuracy": 0.9252648863538155
+        },
+        "search_size": 20088
+      },
+      "chosen_sources": {
+        "moral-late:center": 28,
+        "native:center": 548
+      }
+    }
+  }
+}

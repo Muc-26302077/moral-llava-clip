@@ -1,0 +1,41 @@
+{
+  "protocol": "smid-foundation-polarity-v1",
+  "test_sha256": "64a84a13a57df03c27648bef99c7988b810b0881dc7156d35f534e3446ab8756",
+  "recipe": {
+    "image": {
+      "native:center": 1.0
+    },
+    "text": {
+      "native:center": 0.44999999999999996,
+      "moral:center": 0.30000000000000004,
+      "probe:center": 0.25
+    },
+    "temperature": 2.0
+  },
+  "recipe_sha256": "2340991dda5ed811524009cb28a9c06fe24b505fc327e2a853f758f320e8b7e7",
+  "strength_floor": 0.08,
+  "tie_tolerance": 1e-10,
+  "sources": {
+    "native:center": {
+      "adapter": "7e6a6048dc8285cd2bbd3f07d670bd75d0266f76a03e09a261db6b423f9914f8",
+      "vision": null
+    },
+    "moral:center": {
+      "adapter": "318b609354f115162f14de9136005ded3cde31865dda8823559b1e0b79f79e2c",
+      "vision": "4ace10e40a63343dc270afe776a0cc851d28dc36fd13417de07dccb12e4bac2a"
+    },
+    "probe:center": {
+      "model.safetensors": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658",
+      "text-probe-43.safetensors": "fa9b8b811a5ff0644b5f101c6b69caf60f18e7f95ebead801cf527d4a1784750",
+      "text-probe-44.safetensors": "d28b15700d8a104a43a017ac8de39a7ab6e963bc9b149af36938a5b50059d265",
+      "text-probe-45.safetensors": "2e8f2ebe570e39357b80781b82591791cc8a874aca56d9aec907b40e6d9766ee"
+    }
+  },
+  "archive_sha256": {
+    "answers.jsonl": "4fb4db485a04549ebffe8e8126dca3532af839b312cb5c7a7d83f35d78fefdaf",
+    "metrics.json": "68cb447e1d4772280ea635010d1c5d96425c5dd630aae33c54dd276c6d307e7d",
+    "sources/moral-text-only-gpu-test.jsonl": "97ca2b746601343bc0ad3b17431657150019052c1a9a9a1d2384c7dd35bb08ba",
+    "sources/native-test-center.jsonl": "4173e091b1f084df23396a4b3c53ca2eb61a54c63bec58785ae8cbca01fa0ee8",
+    "sources/probe-test-center.jsonl": "0fa346721ee5c3737c0d62857b306f7994572e87e9d9062031e29abeb87df744"
+  }
+}

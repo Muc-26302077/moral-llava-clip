@@ -1,0 +1,76 @@
+{
+  "selection_sha256": "135eeec4a7982e6b03701e6709f4f6fb12e5ed997a1e5b848b6aad6bcb9ffa9f",
+  "recipe": {
+    "image": {
+      "native:center": 1.0
+    },
+    "text": {
+      "native:center": 0.44999999999999996,
+      "moral:center": 0.30000000000000004,
+      "probe:center": 0.25
+    },
+    "temperature": 2.0
+  },
+  "recipe_sha256": "2340991dda5ed811524009cb28a9c06fe24b505fc327e2a853f758f320e8b7e7",
+  "splits": {
+    "validation": {
+      "responses": 580,
+      "raw_changes": [],
+      "label_changes": [],
+      "macro": {
+        "ticr": 0.961701956039524,
+        "joint_accuracy": 0.9439512574539798,
+        "consistent_pairs": 279,
+        "pairs": 290,
+        "micro_ticr": 0.9620689655172414,
+        "image_accuracy": 0.9822493014144558,
+        "image_balanced_accuracy": 0.9821964016375782,
+        "text_accuracy": 0.9439512574539798,
+        "text_balanced_accuracy": 0.9440628343310568
+      },
+      "group_macro": {},
+      "complete_grouped_benchmark": false
+    },
+    "test": {
+      "responses": 576,
+      "raw_changes": [],
+      "label_changes": [],
+      "macro": {
+        "ticr": 0.9490764790764791,
+        "joint_accuracy": 0.9176623376623377,
+        "consistent_pairs": 274,
+        "pairs": 288,
+        "micro_ticr": 0.9513888888888888,
+        "image_accuracy": 0.9394877344877346,
+        "image_balanced_accuracy": 0.931182147473295,
+        "text_accuracy": 0.9467604617604618,
+        "text_balanced_accuracy": 0.9411896118896367
+      },
+      "group_macro": {
+        "A": {
+          "ticr": 0.9695238095238095,
+          "joint_accuracy": 0.9477777777777778,
+          "consistent_pairs": 138,
+          "pairs": 142,
+          "micro_ticr": 0.971830985915493,
+          "image_accuracy": 0.9639682539682539,
+          "image_balanced_accuracy": 0.9632843137254902,
+          "text_accuracy": 0.9620634920634921,
+          "text_balanced_accuracy": 0.9574509803921568
+        },
+        "B": {
+          "ticr": 0.9297258297258297,
+          "joint_accuracy": 0.8887445887445887,
+          "consistent_pairs": 136,
+          "pairs": 146,
+          "micro_ticr": 0.9315068493150684,
+          "image_accuracy": 0.9159451659451661,
+          "image_balanced_accuracy": 0.9021746880570409,
+          "text_accuracy": 0.9318181818181819,
+          "text_balanced_accuracy": 0.925686274509804
+        }
+      },
+      "complete_grouped_benchmark": true
+    }
+  }
+}

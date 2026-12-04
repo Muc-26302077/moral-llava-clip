@@ -46,6 +46,7 @@ git lfs pull
 已有仓库时，在工作区干净的情况下切换分支。
 
 ```bash
+git remote set-branches --add origin text-fusion-20261204
 git fetch origin text-fusion-20261204
 git switch --track origin/text-fusion-20261204
 git lfs pull
